@@ -1,0 +1,42 @@
+{
+  "name": "vks",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "copy-icons": "node -e \"const fs = require('fs'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\recipe_icon_1780077844447.png', 'src/assets/recipe_icon.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\karuppatti_icon_1780077863839.png', 'src/assets/karuppatti_icon.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\hygiene_icon_south_1780077969792.png', 'src/assets/hygiene_icon.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\quality_icon_south_1780077990579.png', 'src/assets/quality_icon.png');\"",
+    "copy-about-images": "node -e \"const fs = require('fs'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\farmer_support_1780078446526.png', 'src/assets/farmer_support.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\woodfire_prep_1780078466986.png', 'src/assets/woodfire_prep.png');\"",
+    "copy-product-images": "node -e \"const fs = require('fs'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\cholam_pori_urundai_1780125437055.png', 'src/assets/cholam_pori_urundai.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\vembar_karuppatti_1780125457323.png', 'src/assets/vembar_karuppatti.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\peanut_butter_chocolate_1780125477804.png', 'src/assets/peanut_butter_chocolate.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\kadalai_mittai_1780125500835.png', 'src/assets/kadalai_mittai.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\ghee_halwa_1780125520815.png', 'src/assets/ghee_halwa.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\popcorn_1780125852255.png', 'src/assets/popcorn.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\coconut_laddu_1780125870185.png', 'src/assets/coconut_laddu.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\mysore_pak_1780125888809.png', 'src/assets/mysore_pak.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\special_mixture_1780125906291.png', 'src/assets/special_mixture.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\artisan_chocolate_1780125925062.png', 'src/assets/artisan_chocolate.png'); fs.copyFileSync('C:\\\\Users\\\\ELCOT\\\\.gemini\\\\antigravity-ide\\\\brain\\\\692d5349-11f8-49cf-881d-2586cf3ee63c\\\\ellu_puttu_1780125944936.png', 'src/assets/ellu_puttu.png');\""
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^1.17.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.16.0",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss": "^4.3.0",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.184.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "vite": "^8.0.12"
+  }
+}
